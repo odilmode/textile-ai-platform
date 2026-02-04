@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "Geometric Premium White Velvet",
+    "material": "velvet",
+    "price": 18.97,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "geometric",
+    "color": "white",
+    "width_cm": 150,
+    "stock_meters": 477,
+    "image_path": "data/images/001.png",
+    "description": "Elegant geometric velvet suitable for home-decor. Best used in autumn."
+  },
+  {
+    "name": "Plaid Premium Red Tweed",
+    "material": "tweed",
+    "price": 46.27,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "plaid",
+    "color": "red",
+    "width_cm": 90,
+    "stock_meters": 431,
+    "image_path": "data/images/002.png",
+    "description": "Versatile heavy tweed in a stunning red shade. Great for upholstery."
+  },
+  {
+    "name": "Premium Navy Wool",
+    "material": "wool",
+    "price": 40.66,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "solid",
+    "color": "navy",
+    "width_cm": 110,
+    "stock_meters": 170,
+    "image_path": "data/images/003.png",
+    "description": "Versatile heavy wool in a stunning navy shade. Great for suit."
+  },
+  {
+    "name": "Striped Premium Green Linen",
+    "material": "linen",
+    "price": 19.13,
+    "weight": "medium",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "striped",
+    "color": "green",
+    "width_cm": 110,
+    "stock_meters": 400,
+    "image_path": "data/images/004.png",
+    "description": "A medium linen perfect for curtains. Features a striped design in green."
+  },
+  {
+    "name": "Geometric Premium Olive Cotton",
+    "material": "cotton",
+    "price": 8.87,
+    "weight": "medium",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "geometric",
+    "color": "olive",
+    "width_cm": 110,
+    "stock_meters": 368,
+    "image_path": "data/images/005.png",
+    "description": "High-quality olive cotton with a medium feel. Ideal for spring dress projects."
+  },
+  {
+    "name": "Premium Charcoal Wool",
+    "material": "wool",
+    "price": 35.58,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "solid",
+    "color": "charcoal",
+    "width_cm": 150,
+    "stock_meters": 496,
+    "image_path": "data/images/006.png",
+    "description": "Elegant solid wool suitable for formal. Best used in winter."
+  },
+  {
+    "name": "Abstract Premium Red Silk",
+    "material": "silk",
+    "price": 50.57,
+    "weight": "medium",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "abstract",
+    "color": "red",
+    "width_cm": 140,
+    "stock_meters": 331,
+    "image_path": "data/images/007.png",
+    "description": "Versatile medium silk in a stunning red shade. Great for wedding."
+  },
+  {
+    "name": "Abstract Premium Cream Polyester",
+    "material": "polyester",
+    "price": 11.61,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "abstract",
+    "color": "cream",
+    "width_cm": 90,
+    "stock_meters": 392,
+    "image_path": "data/images/008.png",
+    "description": "A heavy polyester perfect for upholstery. Features a abstract design in cream."
+  },
+  {
+    "name": "Geometric Premium Navy Denim",
+    "material": "denim",
+    "price": 16.57,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "geometric",
+    "color": "navy",
+    "width_cm": 140,
+    "stock_meters": 226,
+    "image_path": "data/images/009.png",
+    "description": "Elegant geometric denim suitable for casual. Best used in all-season."
+  },
+  {
+    "name": "Abstract Premium Burgundy Satin",
+    "material": "satin",
+    "price": 17.02,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "abstract",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 322,
+    "image_path": "data/images/010.png",
+    "description": "Elegant abstract satin suitable for wedding. Best used in all-season."
+  },
+  {
+    "name": "Herringbone Premium Burgundy Cotton",
+    "material": "cotton",
+    "price": 13.61,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "herringbone",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 300,
+    "image_path": "data/images/011.png",
+    "description": "High-quality burgundy cotton with a lightweight feel. Ideal for spring home-decor projects."
+  },
+  {
+    "name": "Premium Red Tweed",
+    "material": "tweed",
+    "price": 45.92,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "solid",
+    "color": "red",
+    "width_cm": 110,
+    "stock_meters": 336,
+    "image_path": "data/images/012.png",
+    "description": "High-quality red tweed with a heavy feel. Ideal for winter upholstery projects."
+  },
+  {
+    "name": "Premium Olive Polyester",
+    "material": "polyester",
+    "price": 4.79,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "solid",
+    "color": "olive",
+    "width_cm": 150,
+    "stock_meters": 119,
+    "image_path": "data/images/013.png",
+    "description": "Versatile lightweight polyester in a stunning olive shade. Great for casual."
+  },
+  {
+    "name": "Herringbone Premium Black Chiffon",
+    "material": "chiffon",
+    "price": 15.88,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "herringbone",
+    "color": "black",
+    "width_cm": 90,
+    "stock_meters": 157,
+    "image_path": "data/images/014.png",
+    "description": "Elegant herringbone chiffon suitable for dress. Best used in spring."
+  },
+  {
+    "name": "Premium Teal Wool",
+    "material": "wool",
+    "price": 33.03,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "solid",
+    "color": "teal",
+    "width_cm": 90,
+    "stock_meters": 497,
+    "image_path": "data/images/015.png",
+    "description": "High-quality teal wool with a heavy feel. Ideal for winter suit projects."
+  },
+  {
+    "name": "Floral Premium Cream Polyester",
+    "material": "polyester",
+    "price": 6.55,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "floral",
+    "color": "cream",
+    "width_cm": 150,
+    "stock_meters": 307,
+    "image_path": "data/images/016.png",
+    "description": "A lightweight polyester perfect for curtains. Features a floral design in cream."
+  },
+  {
+    "name": "Striped Premium Black Denim",
+    "material": "denim",
+    "price": 19.49,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "striped",
+    "color": "black",
+    "width_cm": 150,
+    "stock_meters": 309,
+    "image_path": "data/images/017.png",
+    "description": "Versatile heavy denim in a stunning black shade. Great for casual."
+  },
+  {
+    "name": "Floral Premium Navy Wool",
+    "material": "wool",
+    "price": 41.72,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "floral",
+    "color": "navy",
+    "width_cm": 140,
+    "stock_meters": 337,
+    "image_path": "data/images/018.png",
+    "description": "High-quality navy wool with a heavy feel. Ideal for winter casual projects."
+  },
+  {
+    "name": "Polka Dot Premium Olive Tweed",
+    "material": "tweed",
+    "price": 40.34,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "polka dot",
+    "color": "olive",
+    "width_cm": 110,
+    "stock_meters": 316,
+    "image_path": "data/images/019.png",
+    "description": "A heavy tweed perfect for formal. Features a polka dot design in olive."
+  },
+  {
+    "name": "Premium Burgundy Cotton",
+    "material": "cotton",
+    "price": 9.41,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "solid",
+    "color": "burgundy",
+    "width_cm": 90,
+    "stock_meters": 259,
+    "image_path": "data/images/020.png",
+    "description": "A heavy cotton perfect for casual. Features a solid design in burgundy."
+  },
+  {
+    "name": "Plaid Premium Blue Wool",
+    "material": "wool",
+    "price": 25.93,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "plaid",
+    "color": "blue",
+    "width_cm": 150,
+    "stock_meters": 377,
+    "image_path": "data/images/021.png",
+    "description": "Elegant plaid wool suitable for formal. Best used in winter."
+  },
+  {
+    "name": "Polka Dot Premium Red Wool",
+    "material": "wool",
+    "price": 26.23,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "polka dot",
+    "color": "red",
+    "width_cm": 140,
+    "stock_meters": 222,
+    "image_path": "data/images/022.png",
+    "description": "Versatile medium wool in a stunning red shade. Great for suit."
+  },
+  {
+    "name": "Herringbone Premium Blue Satin",
+    "material": "satin",
+    "price": 14.44,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "herringbone",
+    "color": "blue",
+    "width_cm": 140,
+    "stock_meters": 341,
+    "image_path": "data/images/023.png",
+    "description": "Versatile lightweight satin in a stunning blue shade. Great for dress."
+  },
+  {
+    "name": "Abstract Premium Teal Silk",
+    "material": "silk",
+    "price": 33.43,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "abstract",
+    "color": "teal",
+    "width_cm": 90,
+    "stock_meters": 414,
+    "image_path": "data/images/024.png",
+    "description": "A lightweight silk perfect for wedding. Features a abstract design in teal."
+  },
+  {
+    "name": "Plaid Premium Charcoal Cotton",
+    "material": "cotton",
+    "price": 14.34,
+    "weight": "lightweight",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "plaid",
+    "color": "charcoal",
+    "width_cm": 150,
+    "stock_meters": 465,
+    "image_path": "data/images/025.png",
+    "description": "A lightweight cotton perfect for casual. Features a plaid design in charcoal."
+  },
+  {
+    "name": "Abstract Premium Charcoal Tweed",
+    "material": "tweed",
+    "price": 41.18,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "abstract",
+    "color": "charcoal",
+    "width_cm": 140,
+    "stock_meters": 221,
+    "image_path": "data/images/026.png",
+    "description": "Versatile heavy tweed in a stunning charcoal shade. Great for upholstery."
+  },
+  {
+    "name": "Striped Premium Navy Linen",
+    "material": "linen",
+    "price": 27.09,
+    "weight": "medium",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "striped",
+    "color": "navy",
+    "width_cm": 110,
+    "stock_meters": 21,
+    "image_path": "data/images/027.png",
+    "description": "Elegant striped linen suitable for suit. Best used in summer."
+  },
+  {
+    "name": "Floral Premium Green Polyester",
+    "material": "polyester",
+    "price": 4.74,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "floral",
+    "color": "green",
+    "width_cm": 150,
+    "stock_meters": 411,
+    "image_path": "data/images/028.png",
+    "description": "High-quality green polyester with a lightweight feel. Ideal for all-season home-decor projects."
+  },
+  {
+    "name": "Striped Premium White Velvet",
+    "material": "velvet",
+    "price": 34.48,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "striped",
+    "color": "white",
+    "width_cm": 110,
+    "stock_meters": 27,
+    "image_path": "data/images/029.png",
+    "description": "A heavy velvet perfect for home-decor. Features a striped design in white."
+  },
+  {
+    "name": "Plaid Premium Cream Linen",
+    "material": "linen",
+    "price": 17.44,
+    "weight": "medium",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "plaid",
+    "color": "cream",
+    "width_cm": 140,
+    "stock_meters": 19,
+    "image_path": "data/images/030.png",
+    "description": "Versatile medium linen in a stunning cream shade. Great for dress."
+  },
+  {
+    "name": "Polka Dot Premium Teal Silk",
+    "material": "silk",
+    "price": 59.27,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "polka dot",
+    "color": "teal",
+    "width_cm": 90,
+    "stock_meters": 326,
+    "image_path": "data/images/031.png",
+    "description": "High-quality teal silk with a lightweight feel. Ideal for spring dress projects."
+  },
+  {
+    "name": "Premium Black Linen",
+    "material": "linen",
+    "price": 23.83,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "solid",
+    "color": "black",
+    "width_cm": 140,
+    "stock_meters": 148,
+    "image_path": "data/images/032.png",
+    "description": "High-quality black linen with a lightweight feel. Ideal for spring curtains projects."
+  },
+  {
+    "name": "Premium Burgundy Cotton",
+    "material": "cotton",
+    "price": 13.78,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "solid",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 229,
+    "image_path": "data/images/033.png",
+    "description": "Elegant solid cotton suitable for casual. Best used in spring."
+  },
+  {
+    "name": "Geometric Premium White Linen",
+    "material": "linen",
+    "price": 22.09,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "geometric",
+    "color": "white",
+    "width_cm": 90,
+    "stock_meters": 136,
+    "image_path": "data/images/034.png",
+    "description": "Elegant geometric linen suitable for curtains. Best used in spring."
+  },
+  {
+    "name": "Premium Black Cotton",
+    "material": "cotton",
+    "price": 13.32,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "solid",
+    "color": "black",
+    "width_cm": 90,
+    "stock_meters": 455,
+    "image_path": "data/images/035.png",
+    "description": "High-quality black cotton with a lightweight feel. Ideal for all-season dress projects."
+  },
+  {
+    "name": "Floral Premium Cream Cotton",
+    "material": "cotton",
+    "price": 10.27,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "floral",
+    "color": "cream",
+    "width_cm": 150,
+    "stock_meters": 439,
+    "image_path": "data/images/036.png",
+    "description": "A lightweight cotton perfect for home-decor. Features a floral design in cream."
+  },
+  {
+    "name": "Premium Olive Linen",
+    "material": "linen",
+    "price": 13.51,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "solid",
+    "color": "olive",
+    "width_cm": 90,
+    "stock_meters": 318,
+    "image_path": "data/images/037.png",
+    "description": "A lightweight linen perfect for casual. Features a solid design in olive."
+  },
+  {
+    "name": "Abstract Premium Olive Silk",
+    "material": "silk",
+    "price": 40.55,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "abstract",
+    "color": "olive",
+    "width_cm": 150,
+    "stock_meters": 241,
+    "image_path": "data/images/038.png",
+    "description": "Versatile lightweight silk in a stunning olive shade. Great for formal."
+  },
+  {
+    "name": "Abstract Premium Navy Velvet",
+    "material": "velvet",
+    "price": 26.57,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "abstract",
+    "color": "navy",
+    "width_cm": 150,
+    "stock_meters": 421,
+    "image_path": "data/images/039.png",
+    "description": "A heavy velvet perfect for formal. Features a abstract design in navy."
+  },
+  {
+    "name": "Plaid Premium Navy Velvet",
+    "material": "velvet",
+    "price": 16.58,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "plaid",
+    "color": "navy",
+    "width_cm": 110,
+    "stock_meters": 207,
+    "image_path": "data/images/040.png",
+    "description": "High-quality navy velvet with a medium feel. Ideal for winter dress projects."
+  },
+  {
+    "name": "Herringbone Premium Navy Tweed",
+    "material": "tweed",
+    "price": 27.3,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "herringbone",
+    "color": "navy",
+    "width_cm": 140,
+    "stock_meters": 23,
+    "image_path": "data/images/041.png",
+    "description": "A heavy tweed perfect for suit. Features a herringbone design in navy."
+  },
+  {
+    "name": "Premium Navy Linen",
+    "material": "linen",
+    "price": 18.48,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "solid",
+    "color": "navy",
+    "width_cm": 140,
+    "stock_meters": 110,
+    "image_path": "data/images/042.png",
+    "description": "High-quality navy linen with a lightweight feel. Ideal for spring casual projects."
+  },
+  {
+    "name": "Floral Premium Charcoal Wool",
+    "material": "wool",
+    "price": 20.76,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "floral",
+    "color": "charcoal",
+    "width_cm": 90,
+    "stock_meters": 86,
+    "image_path": "data/images/043.png",
+    "description": "High-quality charcoal wool with a heavy feel. Ideal for autumn formal projects."
+  },
+  {
+    "name": "Abstract Premium Navy Linen",
+    "material": "linen",
+    "price": 20.45,
+    "weight": "medium",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "abstract",
+    "color": "navy",
+    "width_cm": 110,
+    "stock_meters": 247,
+    "image_path": "data/images/044.png",
+    "description": "Elegant abstract linen suitable for dress. Best used in summer."
+  },
+  {
+    "name": "Polka Dot Premium Black Satin",
+    "material": "satin",
+    "price": 20.22,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "polka dot",
+    "color": "black",
+    "width_cm": 110,
+    "stock_meters": 230,
+    "image_path": "data/images/045.png",
+    "description": "A lightweight satin perfect for dress. Features a polka dot design in black."
+  },
+  {
+    "name": "Geometric Premium Red Tweed",
+    "material": "tweed",
+    "price": 30.36,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "geometric",
+    "color": "red",
+    "width_cm": 140,
+    "stock_meters": 421,
+    "image_path": "data/images/046.png",
+    "description": "High-quality red tweed with a heavy feel. Ideal for winter suit projects."
+  },
+  {
+    "name": "Premium Burgundy Velvet",
+    "material": "velvet",
+    "price": 15.05,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "solid",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 141,
+    "image_path": "data/images/047.png",
+    "description": "A heavy velvet perfect for formal. Features a solid design in burgundy."
+  },
+  {
+    "name": "Premium White Chiffon",
+    "material": "chiffon",
+    "price": 16.48,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "solid",
+    "color": "white",
+    "width_cm": 150,
+    "stock_meters": 370,
+    "image_path": "data/images/048.png",
+    "description": "Elegant solid chiffon suitable for wedding. Best used in spring."
+  },
+  {
+    "name": "Herringbone Premium Charcoal Silk",
+    "material": "silk",
+    "price": 35.33,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "herringbone",
+    "color": "charcoal",
+    "width_cm": 90,
+    "stock_meters": 143,
+    "image_path": "data/images/049.png",
+    "description": "Versatile medium silk in a stunning charcoal shade. Great for home-decor."
+  },
+  {
+    "name": "Premium Teal Polyester",
+    "material": "polyester",
+    "price": 9.93,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "solid",
+    "color": "teal",
+    "width_cm": 110,
+    "stock_meters": 59,
+    "image_path": "data/images/050.png",
+    "description": "High-quality teal polyester with a heavy feel. Ideal for all-season curtains projects."
+  },
+  {
+    "name": "Geometric Premium Burgundy Silk",
+    "material": "silk",
+    "price": 33.42,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "geometric",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 142,
+    "image_path": "data/images/051.png",
+    "description": "High-quality burgundy silk with a lightweight feel. Ideal for spring home-decor projects."
+  },
+  {
+    "name": "Premium Burgundy Tweed",
+    "material": "tweed",
+    "price": 31.87,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "solid",
+    "color": "burgundy",
+    "width_cm": 150,
+    "stock_meters": 481,
+    "image_path": "data/images/052.png",
+    "description": "High-quality burgundy tweed with a heavy feel. Ideal for winter suit projects."
+  },
+  {
+    "name": "Herringbone Premium Red Denim",
+    "material": "denim",
+    "price": 13.08,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "herringbone",
+    "color": "red",
+    "width_cm": 110,
+    "stock_meters": 270,
+    "image_path": "data/images/053.png",
+    "description": "High-quality red denim with a heavy feel. Ideal for all-season casual projects."
+  },
+  {
+    "name": "Abstract Premium Red Wool",
+    "material": "wool",
+    "price": 31.27,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "abstract",
+    "color": "red",
+    "width_cm": 150,
+    "stock_meters": 302,
+    "image_path": "data/images/054.png",
+    "description": "Elegant abstract wool suitable for upholstery. Best used in winter."
+  },
+  {
+    "name": "Premium Charcoal Chiffon",
+    "material": "chiffon",
+    "price": 11.75,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "solid",
+    "color": "charcoal",
+    "width_cm": 150,
+    "stock_meters": 438,
+    "image_path": "data/images/055.png",
+    "description": "Elegant solid chiffon suitable for dress. Best used in spring."
+  },
+  {
+    "name": "Herringbone Premium White Denim",
+    "material": "denim",
+    "price": 16.68,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "herringbone",
+    "color": "white",
+    "width_cm": 90,
+    "stock_meters": 328,
+    "image_path": "data/images/056.png",
+    "description": "High-quality white denim with a heavy feel. Ideal for all-season casual projects."
+  },
+  {
+    "name": "Geometric Premium Olive Tweed",
+    "material": "tweed",
+    "price": 27.14,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "geometric",
+    "color": "olive",
+    "width_cm": 90,
+    "stock_meters": 142,
+    "image_path": "data/images/057.png",
+    "description": "High-quality olive tweed with a heavy feel. Ideal for winter upholstery projects."
+  },
+  {
+    "name": "Floral Premium Teal Velvet",
+    "material": "velvet",
+    "price": 26.27,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "floral",
+    "color": "teal",
+    "width_cm": 140,
+    "stock_meters": 275,
+    "image_path": "data/images/058.png",
+    "description": "High-quality teal velvet with a heavy feel. Ideal for autumn upholstery projects."
+  },
+  {
+    "name": "Polka Dot Premium Olive Chiffon",
+    "material": "chiffon",
+    "price": 14.65,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "polka dot",
+    "color": "olive",
+    "width_cm": 140,
+    "stock_meters": 389,
+    "image_path": "data/images/059.png",
+    "description": "Elegant polka dot chiffon suitable for dress. Best used in spring."
+  },
+  {
+    "name": "Herringbone Premium Green Silk",
+    "material": "silk",
+    "price": 33.39,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "herringbone",
+    "color": "green",
+    "width_cm": 140,
+    "stock_meters": 147,
+    "image_path": "data/images/060.png",
+    "description": "Elegant herringbone silk suitable for home-decor. Best used in all-season."
+  },
+  {
+    "name": "Herringbone Premium Green Denim",
+    "material": "denim",
+    "price": 16.01,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "herringbone",
+    "color": "green",
+    "width_cm": 140,
+    "stock_meters": 389,
+    "image_path": "data/images/061.png",
+    "description": "A heavy denim perfect for casual. Features a herringbone design in green."
+  },
+  {
+    "name": "Striped Premium Red Denim",
+    "material": "denim",
+    "price": 10.86,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "striped",
+    "color": "red",
+    "width_cm": 110,
+    "stock_meters": 365,
+    "image_path": "data/images/062.png",
+    "description": "High-quality red denim with a heavy feel. Ideal for all-season upholstery projects."
+  },
+  {
+    "name": "Herringbone Premium Burgundy Tweed",
+    "material": "tweed",
+    "price": 40.41,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "herringbone",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 110,
+    "image_path": "data/images/063.png",
+    "description": "A heavy tweed perfect for suit. Features a herringbone design in burgundy."
+  },
+  {
+    "name": "Herringbone Premium Charcoal Denim",
+    "material": "denim",
+    "price": 20.54,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "herringbone",
+    "color": "charcoal",
+    "width_cm": 150,
+    "stock_meters": 236,
+    "image_path": "data/images/064.png",
+    "description": "Versatile heavy denim in a stunning charcoal shade. Great for casual."
+  },
+  {
+    "name": "Premium White Tweed",
+    "material": "tweed",
+    "price": 35.16,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "solid",
+    "color": "white",
+    "width_cm": 140,
+    "stock_meters": 218,
+    "image_path": "data/images/065.png",
+    "description": "Versatile heavy tweed in a stunning white shade. Great for upholstery."
+  },
+  {
+    "name": "Abstract Premium Cream Satin",
+    "material": "satin",
+    "price": 22.0,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "abstract",
+    "color": "cream",
+    "width_cm": 140,
+    "stock_meters": 175,
+    "image_path": "data/images/066.png",
+    "description": "High-quality cream satin with a medium feel. Ideal for all-season formal projects."
+  },
+  {
+    "name": "Herringbone Premium Olive Tweed",
+    "material": "tweed",
+    "price": 22.42,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "herringbone",
+    "color": "olive",
+    "width_cm": 150,
+    "stock_meters": 63,
+    "image_path": "data/images/067.png",
+    "description": "Versatile heavy tweed in a stunning olive shade. Great for suit."
+  },
+  {
+    "name": "Geometric Premium Teal Tweed",
+    "material": "tweed",
+    "price": 29.65,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "geometric",
+    "color": "teal",
+    "width_cm": 150,
+    "stock_meters": 264,
+    "image_path": "data/images/068.png",
+    "description": "High-quality teal tweed with a heavy feel. Ideal for autumn formal projects."
+  },
+  {
+    "name": "Premium Charcoal Denim",
+    "material": "denim",
+    "price": 11.13,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "solid",
+    "color": "charcoal",
+    "width_cm": 90,
+    "stock_meters": 158,
+    "image_path": "data/images/069.png",
+    "description": "A medium denim perfect for upholstery. Features a solid design in charcoal."
+  },
+  {
+    "name": "Plaid Premium Burgundy Satin",
+    "material": "satin",
+    "price": 23.39,
+    "weight": "lightweight",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "plaid",
+    "color": "burgundy",
+    "width_cm": 110,
+    "stock_meters": 340,
+    "image_path": "data/images/070.png",
+    "description": "Versatile lightweight satin in a stunning burgundy shade. Great for formal."
+  },
+  {
+    "name": "Striped Premium Charcoal Silk",
+    "material": "silk",
+    "price": 59.21,
+    "weight": "medium",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "striped",
+    "color": "charcoal",
+    "width_cm": 110,
+    "stock_meters": 34,
+    "image_path": "data/images/071.png",
+    "description": "A medium silk perfect for wedding. Features a striped design in charcoal."
+  },
+  {
+    "name": "Floral Premium Teal Denim",
+    "material": "denim",
+    "price": 18.04,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "floral",
+    "color": "teal",
+    "width_cm": 150,
+    "stock_meters": 250,
+    "image_path": "data/images/072.png",
+    "description": "Elegant floral denim suitable for casual. Best used in all-season."
+  },
+  {
+    "name": "Herringbone Premium Navy Velvet",
+    "material": "velvet",
+    "price": 32.03,
+    "weight": "medium",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "herringbone",
+    "color": "navy",
+    "width_cm": 110,
+    "stock_meters": 418,
+    "image_path": "data/images/073.png",
+    "description": "A medium velvet perfect for upholstery. Features a herringbone design in navy."
+  },
+  {
+    "name": "Premium Blue Silk",
+    "material": "silk",
+    "price": 30.14,
+    "weight": "medium",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "solid",
+    "color": "blue",
+    "width_cm": 150,
+    "stock_meters": 62,
+    "image_path": "data/images/074.png",
+    "description": "High-quality blue silk with a medium feel. Ideal for summer home-decor projects."
+  },
+  {
+    "name": "Plaid Premium Blue Wool",
+    "material": "wool",
+    "price": 24.62,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "plaid",
+    "color": "blue",
+    "width_cm": 150,
+    "stock_meters": 191,
+    "image_path": "data/images/075.png",
+    "description": "A medium wool perfect for upholstery. Features a plaid design in blue."
+  },
+  {
+    "name": "Plaid Premium Black Polyester",
+    "material": "polyester",
+    "price": 11.13,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "plaid",
+    "color": "black",
+    "width_cm": 140,
+    "stock_meters": 485,
+    "image_path": "data/images/076.png",
+    "description": "Versatile heavy polyester in a stunning black shade. Great for home-decor."
+  },
+  {
+    "name": "Herringbone Premium Navy Denim",
+    "material": "denim",
+    "price": 16.66,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "herringbone",
+    "color": "navy",
+    "width_cm": 140,
+    "stock_meters": 53,
+    "image_path": "data/images/077.png",
+    "description": "A heavy denim perfect for upholstery. Features a herringbone design in navy."
+  },
+  {
+    "name": "Polka Dot Premium White Cotton",
+    "material": "cotton",
+    "price": 12.53,
+    "weight": "heavy",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "polka dot",
+    "color": "white",
+    "width_cm": 140,
+    "stock_meters": 157,
+    "image_path": "data/images/078.png",
+    "description": "A heavy cotton perfect for dress. Features a polka dot design in white."
+  },
+  {
+    "name": "Polka Dot Premium Blue Chiffon",
+    "material": "chiffon",
+    "price": 11.18,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "polka dot",
+    "color": "blue",
+    "width_cm": 90,
+    "stock_meters": 364,
+    "image_path": "data/images/079.png",
+    "description": "Versatile lightweight chiffon in a stunning blue shade. Great for wedding."
+  },
+  {
+    "name": "Plaid Premium Charcoal Velvet",
+    "material": "velvet",
+    "price": 19.33,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "plaid",
+    "color": "charcoal",
+    "width_cm": 110,
+    "stock_meters": 346,
+    "image_path": "data/images/080.png",
+    "description": "Versatile medium velvet in a stunning charcoal shade. Great for formal."
+  },
+  {
+    "name": "Premium Green Denim",
+    "material": "denim",
+    "price": 14.84,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "solid",
+    "color": "green",
+    "width_cm": 150,
+    "stock_meters": 403,
+    "image_path": "data/images/081.png",
+    "description": "Elegant solid denim suitable for upholstery. Best used in all-season."
+  },
+  {
+    "name": "Abstract Premium Black Tweed",
+    "material": "tweed",
+    "price": 43.29,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "abstract",
+    "color": "black",
+    "width_cm": 140,
+    "stock_meters": 374,
+    "image_path": "data/images/082.png",
+    "description": "A heavy tweed perfect for upholstery. Features a abstract design in black."
+  },
+  {
+    "name": "Abstract Premium Charcoal Linen",
+    "material": "linen",
+    "price": 17.51,
+    "weight": "lightweight",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "abstract",
+    "color": "charcoal",
+    "width_cm": 110,
+    "stock_meters": 362,
+    "image_path": "data/images/083.png",
+    "description": "Versatile lightweight linen in a stunning charcoal shade. Great for dress."
+  },
+  {
+    "name": "Geometric Premium Charcoal Velvet",
+    "material": "velvet",
+    "price": 24.21,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "geometric",
+    "color": "charcoal",
+    "width_cm": 90,
+    "stock_meters": 423,
+    "image_path": "data/images/084.png",
+    "description": "A heavy velvet perfect for upholstery. Features a geometric design in charcoal."
+  },
+  {
+    "name": "Plaid Premium Burgundy Linen",
+    "material": "linen",
+    "price": 13.86,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "plaid",
+    "color": "burgundy",
+    "width_cm": 90,
+    "stock_meters": 275,
+    "image_path": "data/images/085.png",
+    "description": "Elegant plaid linen suitable for suit. Best used in spring."
+  },
+  {
+    "name": "Abstract Premium Green Cotton",
+    "material": "cotton",
+    "price": 11.89,
+    "weight": "heavy",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "casual"
+    ],
+    "pattern": "abstract",
+    "color": "green",
+    "width_cm": 110,
+    "stock_meters": 135,
+    "image_path": "data/images/086.png",
+    "description": "Elegant abstract cotton suitable for casual. Best used in summer."
+  },
+  {
+    "name": "Geometric Premium Teal Polyester",
+    "material": "polyester",
+    "price": 11.72,
+    "weight": "heavy",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "geometric",
+    "color": "teal",
+    "width_cm": 150,
+    "stock_meters": 15,
+    "image_path": "data/images/087.png",
+    "description": "Elegant geometric polyester suitable for home-decor. Best used in all-season."
+  },
+  {
+    "name": "Premium Olive Wool",
+    "material": "wool",
+    "price": 44.05,
+    "weight": "medium",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "solid",
+    "color": "olive",
+    "width_cm": 140,
+    "stock_meters": 34,
+    "image_path": "data/images/088.png",
+    "description": "High-quality olive wool with a medium feel. Ideal for autumn upholstery projects."
+  },
+  {
+    "name": "Floral Premium Black Wool",
+    "material": "wool",
+    "price": 44.72,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "floral",
+    "color": "black",
+    "width_cm": 110,
+    "stock_meters": 500,
+    "image_path": "data/images/089.png",
+    "description": "High-quality black wool with a medium feel. Ideal for winter upholstery projects."
+  },
+  {
+    "name": "Herringbone Premium Blue Tweed",
+    "material": "tweed",
+    "price": 49.95,
+    "weight": "heavy",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "formal"
+    ],
+    "pattern": "herringbone",
+    "color": "blue",
+    "width_cm": 110,
+    "stock_meters": 195,
+    "image_path": "data/images/090.png",
+    "description": "A heavy tweed perfect for formal. Features a herringbone design in blue."
+  },
+  {
+    "name": "Abstract Premium Charcoal Velvet",
+    "material": "velvet",
+    "price": 31.24,
+    "weight": "medium",
+    "season": [
+      "winter"
+    ],
+    "use_case": [
+      "home-decor"
+    ],
+    "pattern": "abstract",
+    "color": "charcoal",
+    "width_cm": 110,
+    "stock_meters": 33,
+    "image_path": "data/images/091.png",
+    "description": "Elegant abstract velvet suitable for home-decor. Best used in winter."
+  },
+  {
+    "name": "Plaid Premium White Linen",
+    "material": "linen",
+    "price": 12.25,
+    "weight": "lightweight",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "plaid",
+    "color": "white",
+    "width_cm": 150,
+    "stock_meters": 21,
+    "image_path": "data/images/092.png",
+    "description": "Elegant plaid linen suitable for suit. Best used in summer."
+  },
+  {
+    "name": "Striped Premium Green Polyester",
+    "material": "polyester",
+    "price": 11.02,
+    "weight": "medium",
+    "season": [
+      "all-season"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "striped",
+    "color": "green",
+    "width_cm": 110,
+    "stock_meters": 274,
+    "image_path": "data/images/093.png",
+    "description": "Versatile medium polyester in a stunning green shade. Great for upholstery."
+  },
+  {
+    "name": "Polka Dot Premium Olive Chiffon",
+    "material": "chiffon",
+    "price": 18.87,
+    "weight": "lightweight",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "polka dot",
+    "color": "olive",
+    "width_cm": 110,
+    "stock_meters": 91,
+    "image_path": "data/images/094.png",
+    "description": "High-quality olive chiffon with a lightweight feel. Ideal for summer dress projects."
+  },
+  {
+    "name": "Plaid Premium White Silk",
+    "material": "silk",
+    "price": 32.85,
+    "weight": "medium",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "plaid",
+    "color": "white",
+    "width_cm": 140,
+    "stock_meters": 142,
+    "image_path": "data/images/095.png",
+    "description": "Versatile medium silk in a stunning white shade. Great for dress."
+  },
+  {
+    "name": "Premium Green Wool",
+    "material": "wool",
+    "price": 20.49,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "suit"
+    ],
+    "pattern": "solid",
+    "color": "green",
+    "width_cm": 150,
+    "stock_meters": 326,
+    "image_path": "data/images/096.png",
+    "description": "High-quality green wool with a heavy feel. Ideal for autumn suit projects."
+  },
+  {
+    "name": "Herringbone Premium Olive Linen",
+    "material": "linen",
+    "price": 25.4,
+    "weight": "medium",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "dress"
+    ],
+    "pattern": "herringbone",
+    "color": "olive",
+    "width_cm": 150,
+    "stock_meters": 38,
+    "image_path": "data/images/097.png",
+    "description": "Versatile medium linen in a stunning olive shade. Great for dress."
+  },
+  {
+    "name": "Abstract Premium Blue Silk",
+    "material": "silk",
+    "price": 58.55,
+    "weight": "lightweight",
+    "season": [
+      "spring"
+    ],
+    "use_case": [
+      "wedding"
+    ],
+    "pattern": "abstract",
+    "color": "blue",
+    "width_cm": 140,
+    "stock_meters": 277,
+    "image_path": "data/images/098.png",
+    "description": "Elegant abstract silk suitable for wedding. Best used in spring."
+  },
+  {
+    "name": "Herringbone Premium Navy Tweed",
+    "material": "tweed",
+    "price": 34.04,
+    "weight": "heavy",
+    "season": [
+      "autumn"
+    ],
+    "use_case": [
+      "upholstery"
+    ],
+    "pattern": "herringbone",
+    "color": "navy",
+    "width_cm": 90,
+    "stock_meters": 370,
+    "image_path": "data/images/099.png",
+    "description": "Elegant herringbone tweed suitable for upholstery. Best used in autumn."
+  },
+  {
+    "name": "Floral Premium White Linen",
+    "material": "linen",
+    "price": 14.18,
+    "weight": "lightweight",
+    "season": [
+      "summer"
+    ],
+    "use_case": [
+      "curtains"
+    ],
+    "pattern": "floral",
+    "color": "white",
+    "width_cm": 90,
+    "stock_meters": 169,
+    "image_path": "data/images/100.png",
+    "description": "A lightweight linen perfect for curtains. Features a floral design in white."
+  }
+]
